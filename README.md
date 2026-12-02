@@ -32,4 +32,4 @@ Adds balanced, biome-tiered crafting recipes for Bog Witch herbs, spices, utilit
 - Must be installed on both client and server (`EveryoneMustHaveMod`).
 
 ## Source Code
-Full source code is available on [GitHub](https://github.com).
+Full source code is available on [[GitHub](https://github.com).](https://github.com/midgetalien/CraftableRareGoods).
